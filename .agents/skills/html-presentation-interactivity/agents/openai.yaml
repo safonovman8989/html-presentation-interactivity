@@ -1,0 +1,4 @@
+interface:
+  display_name: "Интерактивные HTML-презентации"
+  short_description: "Дизайн и интерактивность HTML-слайдов"
+  default_prompt: "Используй $html-presentation-interactivity: оцени мою HTML-презентацию и предложи улучшения по конкретным слайдам."
